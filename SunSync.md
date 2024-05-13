@@ -35,5 +35,4 @@ There are 6 resources that can be caught:
 - Reports: resource for everyone to get statistics about production on the PV Systems of the owner.
 
 ### Web-App
-
-
+The web-app can be visited from localhost or at [this link](). The home page is the public statistics page for citizens. The user can login as an employee to view more detailed performance data of the PV Systems or as an admin to have the same functionalities of the employee and to manage users, PV Systems and Weather Stations.
