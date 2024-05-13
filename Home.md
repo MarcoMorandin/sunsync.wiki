@@ -15,7 +15,7 @@ docker compose up
 to start all the services (MongoDB is remote; API service, front-end, importer and data simulator with Node-RED are local).
 
 Services can be found at the following links:
-- Node-RED is at [http://localhost:1880]
+- Node-RED is at (http://localhost:1880)
 - API Service is at [http://localhost:3000]
 - Front-End is at [http://localhost:]
 
