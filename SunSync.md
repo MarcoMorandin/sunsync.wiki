@@ -1,4 +1,3 @@
-# Sunsync
 ##### Morandin Marco 228160 - Soldera Marco 226651
 ---
 
