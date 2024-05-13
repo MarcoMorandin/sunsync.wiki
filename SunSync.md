@@ -25,7 +25,14 @@ In alternative the deployed project can be found at [this link]().
 ## Usage
 
 ### API
-
+The API Service can be used from localhost or remote at [this link](). Swagger is available at [this link]() to learn the structure of our API.
+There are 6 resources that can be caught:
+- PvInfo: resource for employee or admin about PV Systems installed;
+- PvData: resource for employee or admin about production data of the PV Systems;
+- WsInfo: resource for employee or admin about Weather Stations used;
+- WsData: resource for employee or admin about Weather Data of the Stations;
+- User: resource for admin, login and change password to manage users;
+- Reports: resource for everyone to get statistics about production on the PV Systems of the owner.
 
 ### Web-App
 
