@@ -25,7 +25,7 @@ In alternative the deployed project can be found at [this link](https://sunsync-
 ## Usage
 
 ### API
-The API Service can be used from localhost or remote at [this link](https://[sunsync-main-service.onrender.com](https://sunsync-main-service.onrender.com). Swagger is available at [this link](https://app.swaggerhub.com/apis/SunSync/SunSync/1.0.0) to learn the structure of our API.
+The API Service can be used from localhost or remote at [this link](https://sunsync-main-service.onrender.com). Swagger is available at [this link](https://app.swaggerhub.com/apis/SunSync/SunSync/1.0.0) to learn the structure of our API.
 There are 6 resources that can be caught:
 - PvInfo: resource for employee or admin about PV Systems installed;
 - PvData: resource for employee or admin about production data of the PV Systems;
