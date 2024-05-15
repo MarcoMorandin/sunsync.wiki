@@ -12,7 +12,7 @@ Then in the main folder of the project run
 ```
 docker compose up
 ```
-to start all the services (MongoDB and data simulator with Node-RED is remote; API service, front-end and importer are local).
+to start all the services (MongoDB and data simulator with Node-RED are remote; API service, front-end and importer are local).
 
 Services can be found at the following links:
 - API Service is at http://localhost:3000
