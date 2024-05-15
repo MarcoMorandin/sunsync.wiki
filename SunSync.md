@@ -8,7 +8,7 @@ npm install
 ```
 Before running the project you have to create a .env file for each subproject following the .env.example structure.
 
-Then in the main folder of the project run
+Then in the main folder of the project run (the first time adding also ```--build```)
 ```
 docker compose up
 ```
